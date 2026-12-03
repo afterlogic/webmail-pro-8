@@ -1,3 +1,32 @@
+[9.8.8]
+[*] Fixed a critical remote code execution vulnerability.
+[*] Fixed IMAP command injection when listing messages.
+[*] Prevented tenant administrators from creating superadmin accounts.
+[*] Prevented tenant administrators from changing another tenant’s mail server settings.
+[*] Enforced tenant administrator permissions for mailbox and file access.
+[*] Restricted public file links to files that have been shared.
+[*] Revoked superadmin sessions on logout and enforced their expiration.
+[*] Preserved the original expiration time when refreshing a session token.
+[*] Fixed stored cross-site scripting in calendar events and tasks.
+[*] Fixed stored cross-site scripting in the admin log viewer.
+[*] Fixed cross-site scripting issues identified in the Aurora security assessment.
+[*] Blocked direct web access to the /dev and /modules directories.
+[*] Optimized contact autocomplete, address book lookups, and recipient processing during send.
+[*] Fixed 404 errors and blank screens during navigation in the mobile web client.
+[*] Restored the redirect to the web client after POST login.
+[+] Added automatic mobile detection and saved the web client preference at the main URL.
+[*] Restored the ability for tenant administrators to create users in their tenant.
+[*] Kept tenant administrators signed in after changing another user’s password.
+[*] Fixed accepting calendar invitations using links in email.
+[*] Restored previews, downloads, and thumbnails for files inside ZIP archives.
+[*] Preserved the original From and To fields when forwarding mail in the mobile client.
+[*] Showed the affected recipient in delivery errors when the mail server provides the address.
+[*] Stopped local files from opening in a new tab when dropped into Favorites or Trash.
+[*] Fixed a misleading quota error when attempting to upload directly to Favorites.
+[*] Displayed a clear mobile sign-in error for unrecognized email domains.
+[+] Added support for configured demo credentials and help text on the mobile sign-in form.
+[*] Various improvements.
+
 [9.8.7]
 [+] Mobile: mail login form migrated to the new Vue.js UI.
 [+] Mobile: added read/unread buttons.
@@ -836,7 +865,7 @@
 [+] Per-user logging in a file (for debugging purposes, see labs.log.specified-by-user parameter in http://www.afterlogic.com/wiki/Advanced_configuration_via_config.php_file_(WebMail_Pro_6_PHP) )
 [*] Auto-checkmail no longer interferes with other operations
 [*] Faster prefetch of e-mails
-[+] Search in e-mails includes СС
+[+] Search in e-mails includes CC
 
 [+] Cancel search
 [*] IMAP quota indicator is more accurate
