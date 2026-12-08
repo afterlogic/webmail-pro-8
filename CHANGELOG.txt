@@ -25,6 +25,7 @@
 [*] Fixed a misleading quota error when attempting to upload directly to Favorites.
 [*] Displayed a clear mobile sign-in error for unrecognized email domains.
 [+] Added support for configured demo credentials and help text on the mobile sign-in form.
+[*] Raised the minimum required PHP version to 8.2.
 [*] Various improvements.
 
 [9.8.7]
