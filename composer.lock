@@ -1139,15 +1139,15 @@
         },
         {
             "name": "afterlogic/aurora-module-mobile-webclient-core",
-            "version": "0.10.19",
+            "version": "0.10.20",
             "source": {
                 "type": "git",
                 "url": "https://github.com/afterlogic/aurora-module-mobile-webclient-core",
-                "reference": "tags/0.10.19"
+                "reference": "tags/0.10.20"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://github.com/afterlogic/aurora-module-mobile-webclient-core/archive/0.10.19.zip"
+                "url": "https://github.com/afterlogic/aurora-module-mobile-webclient-core/archive/0.10.20.zip"
             },
             "require": {
                 "afterlogic/aurora-framework": "~0.10.0 || dev-master",
@@ -1163,7 +1163,7 @@
                     "/"
                 ]
             },
-            "time": "2026-12-01T13:43:05+00:00"
+            "time": "2026-12-29T11:18:22+00:00"
         },
         {
             "name": "afterlogic/aurora-module-mobile-webclient-files",
